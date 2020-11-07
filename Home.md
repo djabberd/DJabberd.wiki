@@ -18,6 +18,7 @@ RFC6120 | Supported | XMPP Core - Since version 0.90 should be mostly compliant 
 RFC6121 | Supported | XMPP IM - Since version 0.90 should be mostly compliant except the Missing Features below
 RFC6122 | Supported | (Obsolete) XMPP Address Format
 RFC7622 | Partially | XMPP Address Format - still follows 6122, needs facelift to the latest stringprep/PRECIS
+RFC7712 | Partially | XMPP Domain Name Association (DNA) - Only supports PKIX and Dialback proofs (as per XMPP Core)
 RFC7950 | Supported | Recommendations for using TLS with XMPP. DJabberd follows those recommendations (at least gives controls for system administrator to apply them)
 RFC8553 | Partially | The SRV record lookup as per defined registery is used to discover TCP endpoint. TXT lookup is not supported.
 ### Optional Features support
