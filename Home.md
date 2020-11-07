@@ -14,8 +14,8 @@ DJabberd does maintain compatibility with obsolete RFC3920/3921 (aka stream v0.9
 --------|-----------|-------------
 RFC3920 | Supported | (Obsolete) XMPP Core - the base of DJabberd implementation
 RFC3921 | Supported | (Obsolete) XMPP IM - the base of DJabberd implementation
-RFC6120 | Supported | XMPP Core - Since version 0.90 should be mostly compliant part the Missing Features below
-RFC6121 | Supported | XMPP IM - Since version 0.90 should be mostly compliant part the Missing Features below
+RFC6120 | Supported | XMPP Core - Since version 0.90 should be mostly compliant except the Missing Features below
+RFC6121 | Supported | XMPP IM - Since version 0.90 should be mostly compliant except the Missing Features below
 RFC6122 | Supported | (Obsolete) XMPP Address Format
 RFC7622 | Partially | XMPP Address Format - still follows 6122, needs facelift to the latest stringprep/PRECIS
 RFC7950 | Supported | Recommendations for using TLS with XMPP. DJabberd follows those recommendations (at least gives controls for system administrator to apply them)
